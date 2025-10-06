@@ -1,0 +1,6 @@
+[
+  { "id": "A", "provider": "AWS",   "resource": "ec2/i-0ab",   "type": "Rightsizing", "current": 220, "projected": 100 },
+  { "id": "B", "provider": "Azure", "resource": "disk/vol-12", "type": "Idle",        "current": 50,  "projected": 0 },
+  { "id": "C", "provider": "GCP",   "resource": "sql/inst-c",  "type": "Rightsizing", "current": 150, "projected": 95 },
+  { "id": "D", "provider": "AWS",   "resource": "ecs/svc-d",   "type": "Scheduling",  "current": 50,  "projected": 50 }
+]
